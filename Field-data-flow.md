@@ -1,0 +1,3 @@
+During a field project the RAF Science and Instrument group will use this tool to assess instrument status and keep track of it in a Google Sheet under the shared Google Drive RAF Science and Instrument Group (RSIG) -> QATools Output -> <year> <project>. For each flight,
+- A PDF of the notebook will be uploaded to this shared drive for reference.
+- The <Project> QAQC checklist sheet will be updated with notes on instrument status.
