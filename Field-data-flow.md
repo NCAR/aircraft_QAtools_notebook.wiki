@@ -1,6 +1,6 @@
 ## Code updates
 RSIG will generally need to make updates to the code to add plots, variables, etc on a per-project basis. To make changes,
-- Changes should be additive (don't delete stuff not being flown for a project - use a boolean to turn it off if you really don't want to see it.
+- Changes should be additive (don't delete stuff not being flown for a project - use a boolean to turn it off if you really don't want to see it).
 - To commit changes to the repo, either create a branch and a pull request to be reviewed by RSIG and the SEs or if you are not that familiar with github, email your changes to an SE who will commit them.
 
 ## Field phase data quality assurance
