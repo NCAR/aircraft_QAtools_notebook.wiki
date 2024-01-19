@@ -4,5 +4,6 @@ During a field project the RAF Science and Instrument group will use this tool t
 - The <Project> QAQC checklist sheet will be updated with notes on instrument status.
 
 ## Post project data management
-PDF's / HTML's will be loaded to the EOL data system (data.eol.ucar.edu) hidden so they are archived with everything else from the project.
-After each project, tag the version of aircraft_QAtools_notebook with the project name so you can go back and see which version was run to generate the plots. Link the version to the dataset in the DTS.
+- Load PDF's / HTML's to the EOL data system (data.eol.ucar.edu) hidden so they are archived with everything else from the project.
+- Tag the version of aircraft_QAtools_notebook with the project name so you can go back and see which version was run to generate the plots.
+- Link the version to the dataset in the DTS.
