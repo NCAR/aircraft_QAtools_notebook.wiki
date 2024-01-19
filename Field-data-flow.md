@@ -6,4 +6,4 @@ During a field project the RAF Science and Instrument group will use this tool t
 ## Post project data management
 - Load PDF's / HTML's to the EOL data system (data.eol.ucar.edu) hidden so they are archived with everything else from the project.
 - Tag the version of aircraft_QAtools_notebook with the project name so you can go back and see which version was run to generate the plots.
-- Link the version to the dataset in the DTS.
+- Link the tagged version to the dataset in the DTS.
